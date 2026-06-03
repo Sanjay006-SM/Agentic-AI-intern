@@ -1,0 +1,266 @@
+{
+  "Apple___Apple_scab": {
+    "description": "A fungal disease that causes dark, olive-colored spots on apple leaves and fruit. It can reduce yield and fruit quality if left untreated.",
+    "symptoms": [
+      "Dark spots on leaves",
+      "Scabby lesions on fruit",
+      "Premature leaf drop"
+    ],
+    "prevention": [
+      "Use resistant apple varieties",
+      "Remove fallen leaves and infected debris",
+      "Maintain good airflow in the canopy"
+    ],
+    "treatment": [
+      "Apply fungicides early in spring",
+      "Prune infected branches",
+      "Use clean pruning tools"
+    ]
+  },
+  "Apple___Black_rot": {
+    "description": "A fungal infection affecting apples, causing dark rot on fruit and lesions on leaves and twigs.",
+    "symptoms": [
+      "Circular brown spots on leaves",
+      "Rotting fruit with concentric rings",
+      "Cankers on branch bark"
+    ],
+    "prevention": [
+      "Remove and destroy infected fruit",
+      "Keep tree canopy open",
+      "Practice sanitation by removing dead wood"
+    ],
+    "treatment": [
+      "Apply copper or organic fungicide",
+      "Prune out cankers",
+      "Disinfect tools between cuts"
+    ]
+  },
+  "Apple___Cedar_apple_rust": {
+    "description": "A rust disease that alternates between apple and cedar trees, producing orange spots and deformities.",
+    "symptoms": [
+      "Yellow-orange spots on apple leaves",
+      "Galls on cedar branches",
+      "Infected fruit may crack"
+    ],
+    "prevention": [
+      "Avoid planting apples near cedar trees",
+      "Plant resistant apple cultivars",
+      "Rake and dispose of fallen leaves"
+    ],
+    "treatment": [
+      "Treat with rust-specific fungicides",
+      "Remove infected leaves",
+      "Keep foliage dry by spacing trees"
+    ]
+  },
+  "Apple___healthy": {
+    "description": "Healthy apple leaf with no visible signs of disease or nutrient deficiency.",
+    "symptoms": ["No visible leaf spots", "Uniform green color", "Strong leaf texture"],
+    "prevention": ["Continue good cultural practices", "Monitor regularly", "Maintain soil fertility"],
+    "treatment": ["No treatment needed", "Keep watering consistent", "Watch for future changes"]
+  },
+  "Blueberry___healthy": {
+    "description": "Healthy blueberry leaf showing normal color and texture, indicating good plant health.",
+    "symptoms": ["Uniform leaf color", "No lesions", "Firm leaf structure"],
+    "prevention": ["Maintain balanced fertilization", "Avoid waterlogged soil", "Monitor for pests"],
+    "treatment": ["No treatment needed", "Protect from late frosts", "Maintain mulch layer"]
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "description": "A fungal disease that causes a white powdery coating over cherry leaves and fruit.",
+    "symptoms": ["White powder on leaves", "Leaf curling", "Poor fruit development"],
+    "prevention": ["Space trees for good air flow", "Apply sulfur before bloom", "Avoid overhead watering"],
+    "treatment": ["Use approved fungicides", "Remove badly infected leaves", "Improve canopy ventilation"]
+  },
+  "Cherry_(including_sour)___healthy": {
+    "description": "Healthy cherry leaf with normal appearance and no disease symptoms.",
+    "symptoms": ["Even green color", "No powdery patches", "Strong leaf edges"],
+    "prevention": ["Keep soil moisture even", "Prune for light penetration", "Monitor for pests"],
+    "treatment": ["No treatment needed", "Continue regular care", "Inspect trees regularly"]
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "description": "A common fungal disease on corn that creates grayish circular leaf spots and reduces photosynthesis.",
+    "symptoms": ["Gray or tan spots with dark borders", "Leaf blight in severe cases", "Premature leaf drying"],
+    "prevention": ["Use resistant hybrids", "Rotate crops", "Avoid overhead irrigation"],
+    "treatment": ["Apply fungicide when necessary", "Manage plant debris", "Monitor humidity levels"]
+  },
+  "Corn_(maize)___Common_rust_": {
+    "description": "Rust disease causing orange pustules on corn leaves, which can reduce plant vigor.",
+    "symptoms": ["Orange-brown pustules", "Leaf chlorosis", "Reduced photosynthetic area"],
+    "prevention": ["Plant resistant varieties", "Monitor early in season", "Promote air circulation"],
+    "treatment": ["Use foliar fungicides", "Remove volunteer corn", "Avoid dense stands"]
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "description": "A serious foliar disease in corn that causes elongated lesions and can devastate yields.",
+    "symptoms": ["Long tan lesions", "Rapid leaf death", "Growth reduction"],
+    "prevention": ["Plant tolerant hybrids", "Rotate with non-host crops", "Control residue"],
+    "treatment": ["Apply fungicide at tassel stage", "Scout regularly", "Avoid late nitrogen applications" ]
+  },
+  "Corn_(maize)___healthy": {
+    "description": "A healthy corn leaf with no visible disease signs and strong green pigmentation.",
+    "symptoms": ["Bright green leaves", "No lesions", "Strong leaf turgor"],
+    "prevention": ["Maintain soil fertility", "Use clean seed", "Avoid overwatering"],
+    "treatment": ["No treatment needed", "Continue monitoring", "Protect from pests"]
+  },
+  "Grape___Black_rot": {
+    "description": "Fungal disease that causes black lesions on grape leaves and shrivels infected fruit.",
+    "symptoms": ["Round black spots on leaves", "Brown fruit rot", "Leaf drop"],
+    "prevention": ["Prune for airflow", "Remove mummified fruit", "Use resistant rootstocks"],
+    "treatment": ["Spray fungicide during bloom", "Clean vineyard floor", "Dispose infected debris"]
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "description": "A trunk disease of grapes that causes necrotic leaf stripes and poor fruit quality.",
+    "symptoms": ["Black or brown leaf bands", "Shriveled berries", "Vine decline"],
+    "prevention": ["Avoid trunk injury", "Use certified vines", "Practice vine balance"],
+    "treatment": ["Remove affected wood", "Maintain vine health", "Follow good sanitation"]
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "description": "Fungal disorder that produces leaf spots and can weaken grapevines before harvest.",
+    "symptoms": ["Small dark spots", "Yellow halos", "Leaf drop"],
+    "prevention": ["Use sulfur dusting", "Ensure good ventilation", "Remove old leaves"],
+    "treatment": ["Apply fungicides early", "Reduce leaf wetness", "Thorough canopy management"]
+  },
+  "Grape___healthy": {
+    "description": "Healthy grape foliage free of spots and discoloration, indicating stable vine health.",
+    "symptoms": ["Uniform leaf color", "No lesions", "Turgid leaf tissue"],
+    "prevention": ["Maintain regular irrigation", "Balance crop load", "Monitor soil nutrition"],
+    "treatment": ["No treatment needed", "Continue monitoring", "Protect from extreme weather"]
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "description": "A deadly citrus disease spread by psyllids that causes yellow shoots and misshapen fruit.",
+    "symptoms": ["Yellow mottled leaves", "Bitter, undersized fruit", "Declining tree vigor"],
+    "prevention": ["Control psyllid vectors", "Use disease-free nursery stock", "Remove infected trees"],
+    "treatment": ["Apply nutritional sprays", "Use vector management", "Remove heavily infected trees"]
+  },
+  "Peach___Bacterial_spot": {
+    "description": "Bacterial disease that produces spots on peach leaves and fruit, reducing quality.",
+    "symptoms": ["Small dark lesions", "Fruit scarring", "Leaf yellowing"],
+    "prevention": ["Prune for air flow", "Avoid overhead watering", "Use resistant cultivars"],
+    "treatment": ["Apply copper sprays", "Remove infected buds", "Sanitize pruning tools"]
+  },
+  "Peach___healthy": {
+    "description": "Healthy peach leaf with even green coloring and no visible disease symptoms.",
+    "symptoms": ["No leaf spots", "Strong leaf structure", "No wilting"],
+    "prevention": ["Maintain tree nutrition", "Mulch the root zone", "Monitor for pests"],
+    "treatment": ["No treatment needed", "Keep regular irrigation", "Monitor for spring diseases"]
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "description": "Bacterial spot on bell peppers causes dark lesions and can reduce marketable yield.",
+    "symptoms": ["Small water-soaked spots", "Brown scabs on fruit", "Leaf yellowing"],
+    "prevention": ["Use clean seed", "Avoid wet foliage", "Rotate crops"],
+    "treatment": ["Apply copper bactericide", "Remove infected plants", "Maintain sanitation" ]
+  },
+  "Pepper,_bell___healthy": {
+    "description": "A healthy bell pepper leaf that indicates good plant vigor and nutrient balance.",
+    "symptoms": ["Vibrant green color", "Smooth leaf surface", "No lesions"],
+    "prevention": ["Keep soil consistently moist", "Mulch around plants", "Inspect regularly"],
+    "treatment": ["No treatment needed", "Monitor for insect damage", "Protect from heat stress"]
+  },
+  "Potato___Early_blight": {
+    "description": "Fungal blight in potatoes that starts as small brown spots and spreads rapidly in warm, wet weather.",
+    "symptoms": ["Target-like leaf lesions", "Leaf yellowing", "Blackened stems"],
+    "prevention": ["Use certified seed", "Space rows for air flow", "Rotate with non-host crops"],
+    "treatment": ["Apply protective fungicide", "Remove infected foliage", "Keep plants dry"]
+  },
+  "Potato___Late_blight": {
+    "description": "A destructive potato disease that causes large dark lesions and can destroy plants quickly.",
+    "symptoms": ["Brown-black leaf spots", "White fungal growth under leaves", "Rotting tubers"],
+    "prevention": ["Plant resistant varieties", "Avoid overhead irrigation", "Remove volunteer potatoes"],
+    "treatment": ["Use systemic fungicides", "Destroy infected plants", "Harvest early if needed"]
+  },
+  "Potato___healthy": {
+    "description": "Healthy potato foliage showing no signs of leaf spot or blight.",
+    "symptoms": ["Uniform green leaves", "No blemishes", "Strong stems"],
+    "prevention": ["Keep soil balanced", "Avoid water stress", "Rotate crops"],
+    "treatment": ["No treatment needed", "Inspect routinely", "Maintain good drainage"]
+  },
+  "Raspberry___healthy": {
+    "description": "Healthy raspberry leaf with no disease symptoms and good leaf structure.",
+    "symptoms": ["Bright green color", "No holes or spots", "Firm leaf edges"],
+    "prevention": ["Manage irrigation carefully", "Mulch beds lightly", "Promote air movement"],
+    "treatment": ["No treatment needed", "Continue regular care", "Protect from late frosts"]
+  },
+  "Soybean___healthy": {
+    "description": "Healthy soybean foliage that indicates a well-managed crop and strong plant health.",
+    "symptoms": ["Even green leaves", "No visible lesions", "Firm stems"],
+    "prevention": ["Keep nutrient levels balanced", "Manage weeds", "Rotate crops"],
+    "treatment": ["No treatment needed", "Monitor for pests", "Maintain soil moisture"]
+  },
+  "Squash___Powdery_mildew": {
+    "description": "A fungal disease that forms a white powder on squash leaves and can weaken vines.",
+    "symptoms": ["White powder on leaf surfaces", "Yellowing leaves", "Reduced fruit quality"],
+    "prevention": ["Space plants for airflow", "Use resistant varieties", "Avoid evening watering"],
+    "treatment": ["Apply organic fungicides", "Remove infected foliage", "Improve sunlight exposure" ]
+  },
+  "Strawberry___Leaf_scorch": {
+    "description": "A fungal disease that causes brown edges and spots on strawberry leaves, often from humid weather.",
+    "symptoms": ["Brown leaf margins", "Small dark spots", "Leaf curling"],
+    "prevention": ["Keep foliage dry", "Mulch to reduce splash", "Space plants properly"],
+    "treatment": ["Apply protective fungicides", "Remove badly damaged leaves", "Keep area free of debris"]
+  },
+  "Strawberry___healthy": {
+    "description": "Healthy strawberry leaf with normal growth and no visible signs of disease.",
+    "symptoms": ["Even green color", "No spots", "Strong leaf texture"],
+    "prevention": ["Maintain soil fertility", "Avoid water on leaves", "Monitor for pests"],
+    "treatment": ["No treatment needed", "Keep plants mulched", "Inspect regularly"]
+  },
+  "Tomato___Bacterial_spot": {
+    "description": "Bacterial spot causes dark lesions on tomato leaves and fruit and is spread by splashing water.",
+    "symptoms": ["Small dark spots on leaves", "Cracked fruit blemishes", "Leaf drop"],
+    "prevention": ["Use disease-free seed", "Water at the base of plants", "Space plants for airflow"],
+    "treatment": ["Apply copper-based bactericide", "Remove infected leaves", "Rotate tomatoes with other crops"]
+  },
+  "Tomato___Early_blight": {
+    "description": "Early blight creates target-shaped spots on tomato foliage and may cause yellowing and defoliation.",
+    "symptoms": ["Concentric rings on leaves", "Leaf yellowing", "Fruit spotting"],
+    "prevention": ["Mulch the soil", "Avoid wetting leaves", "Rotate away from tomatoes"],
+    "treatment": ["Use fungicides on a schedule", "Remove lower leaves", "Stake plants for better air flow"]
+  },
+  "Tomato___Late_blight": {
+    "description": "Late blight is a fast-spreading, destructive disease that affects tomato leaves, stems, and fruit.",
+    "symptoms": ["Large dark lesions", "White fungal growth on leaf undersides", "Fruit rot"],
+    "prevention": ["Grow resistant varieties", "Avoid overhead irrigation", "Destroy volunteer plants"],
+    "treatment": ["Use systemic fungicides", "Remove infected plants", "Harvest early" ]
+  },
+  "Tomato___Leaf_Mold": {
+    "description": "Leaf mold causes yellow spots on tomato leaves and a fuzzy growth beneath the leaves.",
+    "symptoms": ["Yellow patches on upper leaf surfaces", "Gray-green fuzz underneath", "Leaf curling"],
+    "prevention": ["Improve ventilation", "Avoid overcrowding", "Water in the morning"],
+    "treatment": ["Remove infected foliage", "Spray with appropriate fungicide", "Keep humidity low"]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "description": "Septoria leaf spot produces small spots on tomato leaves and can defoliate plants when severe.",
+    "symptoms": ["Small circular spots with dark borders", "Yellowing leaves", "Leaf drop"],
+    "prevention": ["Use drip irrigation", "Mulch soil", "Remove crop debris"],
+    "treatment": ["Apply fungicides regularly", "Prune lower leaves", "Maintain plant spacing"]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "description": "Spider mites are tiny pests that feed on tomato leaves, causing stippling and webbing.",
+    "symptoms": ["Yellow stippling on leaves", "Fine webbing", "Leaf bronzing"],
+    "prevention": ["Keep plants well watered", "Introduce natural predators", "Avoid dusty conditions"],
+    "treatment": ["Use insecticidal soap", "Spray with water to knock mites off", "Apply miticide if needed"]
+  },
+  "Tomato___Target_Spot": {
+    "description": "Target spot creates dark concentric rings on tomato leaves and fruit, reducing yield.",
+    "symptoms": ["Dark target-shaped spots", "Leaf yellowing", "Fruit blemishes"],
+    "prevention": ["Rotate crops", "Avoid overhead irrigation", "Use clean seed"],
+    "treatment": ["Apply fungicide", "Remove affected leaves", "Maintain good air circulation"]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "description": "A viral disease spread by whiteflies that causes yellow curling leaves and stunted tomato plants.",
+    "symptoms": ["Leaf curling and yellowing", "Stunted growth", "Poor fruit set"],
+    "prevention": ["Control whitefly populations", "Use reflective mulches", "Plant resistant varieties"],
+    "treatment": ["Remove infected plants", "Use insect netting", "Practice strict sanitation"]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "description": "A virus that causes mottled leaves and reduced vigor in tomato plants, usually spread by touch.",
+    "symptoms": ["Mottled leaf coloration", "Leaf distortion", "Reduced fruit size"],
+    "prevention": ["Use virus-free seed", "Sanitize tools and hands", "Keep weeds under control"],
+    "treatment": ["Remove infected plants", "Avoid handling healthy plants after sick ones", "Use clean stakes and cages"]
+  },
+  "Tomato___healthy": {
+    "description": "Healthy tomato foliage with strong growth and no signs of disease.",
+    "symptoms": ["Dark green leaves", "No spotting", "Robust stems"],
+    "prevention": ["Maintain balanced fertilization", "Water at the base", "Inspect regularly"],
+    "treatment": ["No treatment needed", "Continue good care", "Protect from extreme heat"]
+  }
+}

@@ -1,0 +1,317 @@
+You are a senior Full Stack AI Engineer.
+
+Build a complete production-ready AI-Based Plant Leaf Disease Detection System using React + FastAPI.
+
+IMPORTANT:
+
+I ALREADY HAVE A TRAINED TENSORFLOW MODEL.
+
+The model file already exists inside my project folder:
+
+best_model.h5
+
+DO NOT retrain the model.
+DO NOT create a new model.
+DO NOT download any dataset.
+DO NOT generate training code.
+
+You must use my existing model file:
+best_model.h5
+
+====================================================
+
+PROJECT NAME
+
+AI-Based Plant Leaf Disease Detection System
+
+====================================================
+
+PROJECT OBJECTIVE
+
+Users can upload a plant leaf image.
+
+The backend should:
+
+1. Load best_model.h5
+2. Preprocess image correctly
+3. Predict disease class
+4. Return:
+   - Plant Name
+   - Disease Name
+   - Confidence Score
+   - Disease Description
+   - Symptoms
+   - Prevention Methods
+   - Treatment Recommendations
+
+====================================================
+
+TECH STACK
+
+Frontend:
+- React
+- Axios
+- Modern CSS
+- Responsive UI
+
+Backend:
+- FastAPI
+- TensorFlow
+- Pillow
+- NumPy
+
+====================================================
+
+MODEL DETAILS
+
+Input Shape:
+
+256 x 256 x 3
+
+Preprocessing:
+
+Use:
+
+from tensorflow.keras.applications.vgg19 import preprocess_input
+
+====================================================
+
+CLASS LABELS
+
+Use the following mapping:
+
+LABELS = {
+0: 'Apple___Apple_scab',
+1: 'Apple___Black_rot',
+2: 'Apple___Cedar_apple_rust',
+3: 'Apple___healthy',
+4: 'Blueberry___healthy',
+5: 'Cherry_(including_sour)___Powdery_mildew',
+6: 'Cherry_(including_sour)___healthy',
+7: 'Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot',
+8: 'Corn_(maize)___Common_rust_',
+9: 'Corn_(maize)___Northern_Leaf_Blight',
+10: 'Corn_(maize)___healthy',
+11: 'Grape___Black_rot',
+12: 'Grape___Esca_(Black_Measles)',
+13: 'Grape___Leaf_blight_(Isariopsis_Leaf_Spot)',
+14: 'Grape___healthy',
+15: 'Orange___Haunglongbing_(Citrus_greening)',
+16: 'Peach___Bacterial_spot',
+17: 'Peach___healthy',
+18: 'Pepper,_bell___Bacterial_spot',
+19: 'Pepper,_bell___healthy',
+20: 'Potato___Early_blight',
+21: 'Potato___Late_blight',
+22: 'Potato___healthy',
+23: 'Raspberry___healthy',
+24: 'Soybean___healthy',
+25: 'Squash___Powdery_mildew',
+26: 'Strawberry___Leaf_scorch',
+27: 'Strawberry___healthy',
+28: 'Tomato___Bacterial_spot',
+29: 'Tomato___Early_blight',
+30: 'Tomato___Late_blight',
+31: 'Tomato___Leaf_Mold',
+32: 'Tomato___Septoria_leaf_spot',
+33: 'Tomato___Spider_mites Two-spotted_spider_mite',
+34: 'Tomato___Target_Spot',
+35: 'Tomato___Tomato_Yellow_Leaf_Curl_Virus',
+36: 'Tomato___Tomato_mosaic_virus',
+37: 'Tomato___healthy'
+}
+
+====================================================
+
+BACKEND REQUIREMENTS
+
+Create:
+
+backend/
+
+├── main.py
+├── predictor.py
+├── labels.py
+├── disease_info.json
+├── best_model.h5
+├── requirements.txt
+
+FastAPI Endpoints:
+
+GET /
+
+GET /health
+
+POST /predict
+
+POST /predict should:
+
+- Accept image upload
+- Resize image to 256x256
+- Apply VGG19 preprocess_input
+- Run model prediction
+- Get highest confidence class
+- Convert class index using LABELS
+- Fetch disease details from disease_info.json
+- Return JSON response
+
+Example:
+
+{
+  "plant": "Tomato",
+  "disease": "Tomato Yellow Leaf Curl Virus",
+  "confidence": 99.8,
+  "description": "...",
+  "symptoms": [...],
+  "treatment": [...]
+}
+
+====================================================
+
+DISEASE DATABASE
+
+Create disease_info.json.
+
+Include all 38 diseases.
+
+Each disease should contain:
+
+{
+   "description": "",
+   "symptoms": [],
+   "prevention": [],
+   "treatment": []
+}
+
+Generate meaningful agricultural information.
+
+====================================================
+
+FRONTEND REQUIREMENTS
+
+Create:
+
+frontend/
+
+React Application
+
+Pages:
+
+1. Home Page
+
+Features:
+
+- Upload Image
+- Drag & Drop Support
+- Image Preview
+- Predict Button
+
+2. Result Page
+
+Display:
+
+- Uploaded Image
+- Plant Name
+- Disease Name
+- Confidence Score
+- Description
+- Symptoms
+- Prevention
+- Treatment
+
+====================================================
+
+UI REQUIREMENTS
+
+Create a modern agriculture-themed interface.
+
+Colors:
+
+- Green
+- White
+- Light Gray
+
+Add:
+
+- Navbar
+- Hero Section
+- Upload Card
+- Prediction Card
+- Loading Animation
+
+Must be responsive for:
+
+- Mobile
+- Tablet
+- Desktop
+
+====================================================
+
+PROJECT FEATURES
+
+Core Features:
+
+✔ Leaf Image Upload
+
+✔ AI Prediction
+
+✔ Disease Information
+
+✔ Confidence Score
+
+✔ Responsive Design
+
+Bonus Features:
+
+✔ Prediction History (Local Storage)
+
+✔ Download Result as PDF
+
+✔ Dark Mode Toggle
+
+====================================================
+
+API INTEGRATION
+
+Frontend should communicate with FastAPI using Axios.
+
+Create reusable API service files.
+
+Handle:
+
+- Errors
+- Loading States
+- Invalid Images
+
+====================================================
+
+OUTPUT REQUIRED
+
+Generate:
+
+1. Complete folder structure
+
+2. All backend code
+
+3. All frontend code
+
+4. requirements.txt
+
+5. package.json
+
+6. README.md
+
+7. Run instructions
+
+8. Deployment instructions
+
+Ensure the project runs locally with:
+
+Backend:
+uvicorn main:app --reload
+
+Frontend:
+npm install
+npm run dev
+
+Generate production-quality code.

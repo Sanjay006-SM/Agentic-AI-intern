@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+.env
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+backend/best_model.h5
